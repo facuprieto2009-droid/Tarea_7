@@ -1,0 +1,36 @@
+Ejercicio 1: El Rastro del Código (Teórico - ¿Qué imprime?)
+Observá el siguiente código con atención. Seguí el camino de la variable result y anotá en tu cuaderno (txt) qué valor final se imprime en la consola el numero de valor lo eijes tu utilizar uno mayor a 30 y otro menor a 15.
+
+
+// Definimos constantes y variables
+const multiplicador = 2;
+let result = 10;
+
+// Una función de "Primer Grado" (recibe datos y opera)
+const procesar = (valor) => {
+    let bono = 5;
+    if (valor > 15) {
+        return (valor * multiplicador) + bono;
+    } else {
+        return valor + bono;
+    }
+}
+El resultado de esta función de primer grado es 0
+
+// Un vector simple
+const numeros = [5, 20];
+
+// Recorremos el vector
+numeros.forEach(num => {
+    let temporal = procesar(num);
+    if (temporal > 30) {
+        result += temporal;
+    } else {
+        result -= temporal;
+    }
+});
+
+console.log("El resultado final es:", result);
+
+El resultado que imprime en consola es 45
+
